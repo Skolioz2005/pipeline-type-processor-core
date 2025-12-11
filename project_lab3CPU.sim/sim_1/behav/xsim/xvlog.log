@@ -1,0 +1,18 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/vivado/Xilinx_Windows_Unpacked_2022_2/Vivado/2022.2/bin/nemoe/lab6/project_lab3CPU/project_lab3CPU.srcs/sources_1/new/CPU_Pipe.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module CPU_Pipe
+WARNING: [VRFC 10-9336] redeclaration of ANSI port 'pc' is not allowed [D:/vivado/Xilinx_Windows_Unpacked_2022_2/Vivado/2022.2/bin/nemoe/lab6/project_lab3CPU/project_lab3CPU.srcs/sources_1/new/CPU_Pipe.v:41]
+WARNING: [VRFC 10-928] indexed range expression contains whitespace between - and : [D:/vivado/Xilinx_Windows_Unpacked_2022_2/Vivado/2022.2/bin/nemoe/lab6/project_lab3CPU/project_lab3CPU.srcs/sources_1/new/CPU_Pipe.v:256]
+WARNING: [VRFC 10-3380] identifier 'PROG_ADDR_SIZE' is used before its declaration [D:/vivado/Xilinx_Windows_Unpacked_2022_2/Vivado/2022.2/bin/nemoe/lab6/project_lab3CPU/project_lab3CPU.srcs/sources_1/new/CPU_Pipe.v:4]
+WARNING: [VRFC 10-3380] identifier 'jmp_flag' is used before its declaration [D:/vivado/Xilinx_Windows_Unpacked_2022_2/Vivado/2022.2/bin/nemoe/lab6/project_lab3CPU/project_lab3CPU.srcs/sources_1/new/CPU_Pipe.v:87]
+WARNING: [VRFC 10-3380] identifier 'RF_addr' is used before its declaration [D:/vivado/Xilinx_Windows_Unpacked_2022_2/Vivado/2022.2/bin/nemoe/lab6/project_lab3CPU/project_lab3CPU.srcs/sources_1/new/CPU_Pipe.v:130]
+WARNING: [VRFC 10-3380] identifier 'RF_data' is used before its declaration [D:/vivado/Xilinx_Windows_Unpacked_2022_2/Vivado/2022.2/bin/nemoe/lab6/project_lab3CPU/project_lab3CPU.srcs/sources_1/new/CPU_Pipe.v:131]
+WARNING: [VRFC 10-3380] identifier 'mem_addr' is used before its declaration [D:/vivado/Xilinx_Windows_Unpacked_2022_2/Vivado/2022.2/bin/nemoe/lab6/project_lab3CPU/project_lab3CPU.srcs/sources_1/new/CPU_Pipe.v:189]
+WARNING: [VRFC 10-3380] identifier 'mem_data' is used before its declaration [D:/vivado/Xilinx_Windows_Unpacked_2022_2/Vivado/2022.2/bin/nemoe/lab6/project_lab3CPU/project_lab3CPU.srcs/sources_1/new/CPU_Pipe.v:190]
+WARNING: [VRFC 10-3380] identifier 'RF_addr' is used before its declaration [D:/vivado/Xilinx_Windows_Unpacked_2022_2/Vivado/2022.2/bin/nemoe/lab6/project_lab3CPU/project_lab3CPU.srcs/sources_1/new/CPU_Pipe.v:196]
+WARNING: [VRFC 10-3380] identifier 'RF_data' is used before its declaration [D:/vivado/Xilinx_Windows_Unpacked_2022_2/Vivado/2022.2/bin/nemoe/lab6/project_lab3CPU/project_lab3CPU.srcs/sources_1/new/CPU_Pipe.v:197]
+WARNING: [VRFC 10-3380] identifier 'RF_addr' is used before its declaration [D:/vivado/Xilinx_Windows_Unpacked_2022_2/Vivado/2022.2/bin/nemoe/lab6/project_lab3CPU/project_lab3CPU.srcs/sources_1/new/CPU_Pipe.v:203]
+WARNING: [VRFC 10-3380] identifier 'RF_data' is used before its declaration [D:/vivado/Xilinx_Windows_Unpacked_2022_2/Vivado/2022.2/bin/nemoe/lab6/project_lab3CPU/project_lab3CPU.srcs/sources_1/new/CPU_Pipe.v:204]
+WARNING: [VRFC 10-3380] identifier 'mem_addr' is used before its declaration [D:/vivado/Xilinx_Windows_Unpacked_2022_2/Vivado/2022.2/bin/nemoe/lab6/project_lab3CPU/project_lab3CPU.srcs/sources_1/new/CPU_Pipe.v:210]
+WARNING: [VRFC 10-3380] identifier 'mem_data' is used before its declaration [D:/vivado/Xilinx_Windows_Unpacked_2022_2/Vivado/2022.2/bin/nemoe/lab6/project_lab3CPU/project_lab3CPU.srcs/sources_1/new/CPU_Pipe.v:211]
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/vivado/Xilinx_Windows_Unpacked_2022_2/Vivado/2022.2/bin/nemoe/lab6/project_lab3CPU/project_lab3CPU.srcs/sim_1/new/test.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module CPU
