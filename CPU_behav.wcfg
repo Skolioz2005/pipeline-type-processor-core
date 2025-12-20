@@ -11,15 +11,19 @@
       </db_ref>
    </db_ref_list>
    <zoom_setting>
-      <ZoomStartTime time="45.327 ns"></ZoomStartTime>
-      <ZoomEndTime time="432.328 ns"></ZoomEndTime>
-      <Cursor1Time time="189.827 ns"></Cursor1Time>
+      <ZoomStartTime time="369.080 ns"></ZoomStartTime>
+      <ZoomEndTime time="535.881 ns"></ZoomEndTime>
+      <Cursor1Time time="442.280 ns"></Cursor1Time>
    </zoom_setting>
    <column_width_setting>
-      <NameColumnWidth column_width="163"></NameColumnWidth>
+      <NameColumnWidth column_width="139"></NameColumnWidth>
       <ValueColumnWidth column_width="58"></ValueColumnWidth>
    </column_width_setting>
-   <WVObjectSize size="74" />
+   <WVObjectSize size="75" />
+   <wave_markers>
+      <marker time="235000" label="" />
+      <marker time="475480" label="" />
+   </wave_markers>
    <wvobject fp_name="/CPU/clk" type="logic">
       <obj_property name="ElementShortName">clk</obj_property>
       <obj_property name="ObjectShortName">clk</obj_property>
@@ -44,6 +48,7 @@
    <wvobject fp_name="/CPU/uut/pc" type="array">
       <obj_property name="ElementShortName">pc[5:0]</obj_property>
       <obj_property name="ObjectShortName">pc[5:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
    </wvobject>
    <wvobject fp_name="/CPU/uut/RF" type="array">
       <obj_property name="ElementShortName">RF[0:7][31:0]</obj_property>
@@ -57,6 +62,26 @@
       <obj_property name="ElementShortName">PROG_MEM[0:63][39:0]</obj_property>
       <obj_property name="ObjectShortName">PROG_MEM[0:63][39:0]</obj_property>
    </wvobject>
+   <wvobject fp_name="/CPU/uut/addr_mem_1" type="array">
+      <obj_property name="ElementShortName">addr_mem_1[3:0]</obj_property>
+      <obj_property name="ObjectShortName">addr_mem_1[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/CPU/uut/cop_4" type="array">
+      <obj_property name="ElementShortName">cop_4[3:0]</obj_property>
+      <obj_property name="ObjectShortName">cop_4[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/CPU/uut/jmp_flag" type="logic">
+      <obj_property name="ElementShortName">jmp_flag</obj_property>
+      <obj_property name="ObjectShortName">jmp_flag</obj_property>
+   </wvobject>
+   <wvobject fp_name="/CPU/uut/opB" type="array">
+      <obj_property name="ElementShortName">opB[31:0]</obj_property>
+      <obj_property name="ObjectShortName">opB[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/CPU/uut/res_next" type="array">
+      <obj_property name="ElementShortName">res_next[63:0]</obj_property>
+      <obj_property name="ObjectShortName">res_next[63:0]</obj_property>
+   </wvobject>
    <wvobject fp_name="/CPU/uut/cop_1" type="array">
       <obj_property name="ElementShortName">cop_1[3:0]</obj_property>
       <obj_property name="ObjectShortName">cop_1[3:0]</obj_property>
@@ -64,6 +89,10 @@
    <wvobject fp_name="/CPU/uut/cop_2" type="array">
       <obj_property name="ElementShortName">cop_2[3:0]</obj_property>
       <obj_property name="ObjectShortName">cop_2[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/CPU/uut/cop_3" type="array">
+      <obj_property name="ElementShortName">cop_3[3:0]</obj_property>
+      <obj_property name="ObjectShortName">cop_3[3:0]</obj_property>
    </wvobject>
    <wvobject fp_name="/CPU/uut/addr_r_4" type="array">
       <obj_property name="ElementShortName">addr_r_4[2:0]</obj_property>
@@ -73,13 +102,13 @@
       <obj_property name="ElementShortName">addr_r_1_1[2:0]</obj_property>
       <obj_property name="ObjectShortName">addr_r_1_1[2:0]</obj_property>
    </wvobject>
-   <wvobject fp_name="/CPU/uut/addr_r_2_1" type="array">
-      <obj_property name="ElementShortName">addr_r_2_1[2:0]</obj_property>
-      <obj_property name="ObjectShortName">addr_r_2_1[2:0]</obj_property>
-   </wvobject>
    <wvobject fp_name="/CPU/uut/addr_r_1_2" type="array">
       <obj_property name="ElementShortName">addr_r_1_2[2:0]</obj_property>
       <obj_property name="ObjectShortName">addr_r_1_2[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/CPU/uut/addr_r_2_1" type="array">
+      <obj_property name="ElementShortName">addr_r_2_1[2:0]</obj_property>
+      <obj_property name="ObjectShortName">addr_r_2_1[2:0]</obj_property>
    </wvobject>
    <wvobject fp_name="/CPU/uut/addr_r_2_2" type="array">
       <obj_property name="ElementShortName">addr_r_2_2[2:0]</obj_property>
@@ -112,14 +141,6 @@
    <wvobject fp_name="/CPU/uut/addr_mem_2" type="array">
       <obj_property name="ElementShortName">addr_mem_2[3:0]</obj_property>
       <obj_property name="ObjectShortName">addr_mem_2[3:0]</obj_property>
-   </wvobject>
-   <wvobject fp_name="/CPU/uut/cop_3" type="array">
-      <obj_property name="ElementShortName">cop_3[3:0]</obj_property>
-      <obj_property name="ObjectShortName">cop_3[3:0]</obj_property>
-   </wvobject>
-   <wvobject fp_name="/CPU/uut/cop_4" type="array">
-      <obj_property name="ElementShortName">cop_4[3:0]</obj_property>
-      <obj_property name="ObjectShortName">cop_4[3:0]</obj_property>
    </wvobject>
    <wvobject fp_name="/CPU/uut/cmd_reg_0" type="array">
       <obj_property name="ElementShortName">cmd_reg_0[39:0]</obj_property>
@@ -169,10 +190,6 @@
       <obj_property name="ElementShortName">opA_2_next[31:0]</obj_property>
       <obj_property name="ObjectShortName">opA_2_next[31:0]</obj_property>
    </wvobject>
-   <wvobject fp_name="/CPU/uut/opB" type="array">
-      <obj_property name="ElementShortName">opB[31:0]</obj_property>
-      <obj_property name="ObjectShortName">opB[31:0]</obj_property>
-   </wvobject>
    <wvobject fp_name="/CPU/uut/opB_next" type="array">
       <obj_property name="ElementShortName">opB_next[31:0]</obj_property>
       <obj_property name="ObjectShortName">opB_next[31:0]</obj_property>
@@ -180,10 +197,6 @@
    <wvobject fp_name="/CPU/uut/res" type="array">
       <obj_property name="ElementShortName">res[63:0]</obj_property>
       <obj_property name="ObjectShortName">res[63:0]</obj_property>
-   </wvobject>
-   <wvobject fp_name="/CPU/uut/res_next" type="array">
-      <obj_property name="ElementShortName">res_next[63:0]</obj_property>
-      <obj_property name="ObjectShortName">res_next[63:0]</obj_property>
    </wvobject>
    <wvobject fp_name="/CPU/uut/pc_next" type="array">
       <obj_property name="ElementShortName">pc_next[5:0]</obj_property>
@@ -236,10 +249,6 @@
    <wvobject fp_name="/CPU/uut/RF_enable" type="logic">
       <obj_property name="ElementShortName">RF_enable</obj_property>
       <obj_property name="ObjectShortName">RF_enable</obj_property>
-   </wvobject>
-   <wvobject fp_name="/CPU/uut/jmp_flag" type="logic">
-      <obj_property name="ElementShortName">jmp_flag</obj_property>
-      <obj_property name="ObjectShortName">jmp_flag</obj_property>
    </wvobject>
    <wvobject fp_name="/CPU/uut/CMD_SIZE" type="array">
       <obj_property name="ElementShortName">CMD_SIZE[31:0]</obj_property>

@@ -362,5 +362,49 @@ RF_ADDR_SIZE -: RF_ADDR_SIZE];
  end
 
  wire jmp_flag = !res && cop_4 == JMPL || cop_4 == JMP;
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+// ==== ADD DEBUG ==== //
+always @(posedge clk) begin
+    if (!reset) begin
+        // Стадия Decode 1
+        if (cop_1 == ADD) begin
+            $display("\n[ADD ID1] Command: %h", cmd_reg_0);
+            $display("  Reading RF[%0d] for opA_1", addr_r_1_1);
+            $display("  RF[%0d] = %0d", addr_r_1_1, RF[addr_r_1_1]);
+        end
+        
+        // Стадия Decode 2  
+        if (cop_2 == ADD) begin
+            $display("[ADD ID2] Reading RF[%0d] for opB", addr_r_2_2);
+            $display("  RF[%0d] = %0d", addr_r_2_2, RF[addr_r_2_2]);
+            $display("  opA_1 = %0d, will compute: %0d + %0d", 
+                     opA_1, opA_1, RF[addr_r_2_2]);
+        end
+        
+        // Стадия Execute
+        if (cop_3 == ADD) begin
+            $display("[ADD EX] Computing: %0d + %0d = %0d",
+                     opA_2, opB, opA_2 + opB);
+        end
+        
+        // Стадия Writeback
+        if (cop_4 == ADD && RF_enable) begin
+            $display("[ADD WB] Writing RF[%0d] = %0d", RF_addr, RF_data);
+            $display("  Expected: RF[%0d] = RF[%0d] + RF[%0d] = %0d + %0d = %0d",
+                     addr_r_3_4, addr_r_1_4, addr_r_2_4,
+                     RF[addr_r_1_4], RF[addr_r_2_4], 
+                     RF[addr_r_1_4] + RF[addr_r_2_4]);
+        end
+    end
+end
+ 
+ 
 
 endmodule

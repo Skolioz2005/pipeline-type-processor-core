@@ -6,10 +6,4 @@ Starting static elaboration
 Pass Through NonSizing Optimizer
 WARNING: [VRFC 10-3091] actual bit length 5 differs from formal bit length 6 for port 'pc' [D:/vivado/Xilinx_Windows_Unpacked_2022_2/Vivado/2022.2/bin/nemoe/lab6/project_lab3CPU/project_lab3CPU.srcs/sim_1/new/test.v:12]
 Completed static elaboration
-Starting simulation data flow analysis
-Completed simulation data flow analysis
-Time Resolution for simulation is 1ps
-Compiling module xil_defaultlib.CPU_Pipe_default
-Compiling module xil_defaultlib.CPU
-Compiling module xil_defaultlib.glbl
-Built simulation snapshot CPU_behav
+INFO: [XSIM 43-4323] No Change in HDL. Linking previously generated obj files to create kernel
